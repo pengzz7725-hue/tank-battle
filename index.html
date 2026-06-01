@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>坦克大战 Tank Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrap">
+    <h1>坦克大战 · Tank Battle</h1>
+
+    <div class="hud">
+      <span>关卡 <b id="level">1</b></span>
+      <span>得分 <b id="score">0</b></span>
+      <span>生命 <b id="lives">3</b></span>
+      <span>剩余敌人 <b id="enemiesLeft">0</b></span>
+    </div>
+
+    <div class="stage">
+      <canvas id="game" width="520" height="520"></canvas>
+      <div id="overlay" class="overlay">
+        <div id="overlayTitle">坦克大战</div>
+        <div id="overlayText">保护基地，消灭所有敌方坦克！</div>
+        <button id="startBtn">开始游戏</button>
+      </div>
+    </div>
+
+    <div class="help">
+      <p><b>操作：</b>方向键 / WASD 移动 &nbsp;·&nbsp; 空格 / J 射击 &nbsp;·&nbsp; P 暂停</p>
+      <p>守住下方的鹰旗基地，别让它被摧毁，也别让自己的坦克被全部打光。</p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
